@@ -11,4 +11,4 @@ const require = createRequire(import.meta.url);
 export default defineConfig([
   ...nextVitals,
   globalIgnores(['.next/**', 'node_modules/**']),
-]); 
+]);
